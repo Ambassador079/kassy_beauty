@@ -3,7 +3,7 @@
 // ============================================================
 import { img } from "framer-motion/client";
 import heroImg1 from "../assets/images/make up 2.avif";
-import heroImg2 from "../assets/images/hero.png";
+
 // import makeUp3 from "..//assets/images/make up 3.avif";
 import makeUp3 from "..//assets/images/Makeup Glam 3.webp";
 
