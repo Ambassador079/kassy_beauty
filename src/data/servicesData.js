@@ -3,14 +3,14 @@
 // ============================================================
 import gele1 from "../assets/images/Gele Styling 2.avif";
 import lash1 from "../assets/images/Lash Extensions 3.avif";
+import nailArtistry from "../assets/images/nail artistry.png";
 export const servicesData = [
   {
     id: 1,
     title: "Nail Artistry",
     description:
       "From timeless classics to bold statement sets, every nail is a canvas. We craft bespoke nail designs tailored to your personality and occasion.",
-    image:
-      "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80",
+    image: nailArtistry,
     icon: "✦",
     tag: "Most Loved",
   },
