@@ -1,7 +1,11 @@
 // ============================================================
 // TESTIMONIALS DATA — Edit client reviews here
 // ============================================================
-
+import test1 from "../assets/images/test1.png";
+import testl from "../assets/images/testl.png";
+import testn from "../assets/images/testn.png";
+import testg from "../assets/images/testg.png";
+import testm from "../assets/images/testm.png";
 export const testimonialsData = [
   {
     id: 1,
@@ -10,8 +14,7 @@ export const testimonialsData = [
     review:
       "Kassy did my bridal makeup and I felt like an absolute queen. She understood my vision perfectly and made me look stunning without overdoing it. Everyone at my wedding couldn't stop complimenting me!",
     rating: 5,
-    avatar:
-      "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80",
+    avatar: test1,
     service: "Bridal Makeup",
   },
   {
@@ -21,8 +24,7 @@ export const testimonialsData = [
     review:
       "My lash extensions have been the best investment! They look so natural yet dramatic. Kassy is meticulous and gentle — I've been a loyal client for over a year now.",
     rating: 5,
-    avatar:
-      "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=100&q=80",
+    avatar: testl,
     service: "Lash Extensions",
   },
   {
@@ -32,8 +34,7 @@ export const testimonialsData = [
     review:
       "The nail set she created for my birthday was everything! Custom design, perfect shape, and they lasted weeks. Kassy truly treats every client like royalty.",
     rating: 5,
-    avatar:
-      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=100&q=80",
+    avatar: testn,
     service: "Nail Artistry",
   },
   {
@@ -43,8 +44,7 @@ export const testimonialsData = [
     review:
       "I had my Gele tied for my sister's traditional wedding and everyone wanted to know who did it. Kassy's work is elegant, secure, and absolutely breathtaking.",
     rating: 5,
-    avatar:
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=100&q=80",
+    avatar: testg,
     service: "Gele Styling",
   },
   {
@@ -54,8 +54,7 @@ export const testimonialsData = [
     review:
       "Got my makeup done for my graduation shoot and I cried happy tears when I saw myself. Kassy has a gift — she knows exactly how to make you look your absolute best!",
     rating: 5,
-    avatar:
-      "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=100&q=80",
+    avatar: testm,
     service: "Makeup Glam",
   },
 ];
